@@ -13,14 +13,14 @@ Cybersecurity professional specializing in offensive Security Engineering, Penet
 **I have a strong grasp of agentic automation, workflow design, and orchestration harnesses for security engineering.**
 
 **My Services:**
-• Web, API, and mobile penetration testing
-• Source code review for secure development
-• Security Automation(agentic , mcp.....)
-• Ai security ( prompt injection , llm deep testing )
-• Security audits
-• Infrastructure penetration testing
-• Desktop and mobile application reverse engineering to find exploitable vulnerabilities and flaws
-• Technical documentation and write-ups
+- Web, API, and mobile penetration testing
+- Source code review for secure development
+- Security Automation(agentic , mcp.....)
+- Ai security ( prompt injection , llm deep testing )
+- Security audits
+- Infrastructure penetration testing
+- Desktop and mobile application reverse engineering to find exploitable vulnerabilities and flaws
+- Technical documentation and write-ups
 
 **My Approach**
 I like going deep into how systems actually work , I am not a fan of abstraction layers
