@@ -7,7 +7,7 @@
 ## About Me
 Hello world !! i am Atif
 
-Cybersecurity professional specializing in offensive Security Engineering, Penetration testing, system Programming.
+Cybersecurity professional specializing in offensive Security Engineering, Penetration testing, vulnerability Research.
 
 2yr+ Experienced in web/api/mobile app exploitation , infra penetration testing, Reversing applications, and hands-on offensive research, with a focus on strengthening digital infrastructure through proactive, ethical attack methodologies.
 **I have a strong grasp of agentic automation, workflow design, and orchestration harnesses for security engineering.**
